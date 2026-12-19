@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.wav
+*.flac
+*.mp3
+*.log
+.env*
+.vscode/
+.idea/
+.DS_Store
